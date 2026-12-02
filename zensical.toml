@@ -8,7 +8,8 @@ nav = [
   { "Start" = "index.md"},
   { "Use online" = "use.md"},
   { "Examples" = "examples.md"},
-  { "Download" = "download.md"}
+  { "Download" = "download.md"},
+  { "Screenshots" = "screenshots.md"}
 ]
 
 [project.theme]
