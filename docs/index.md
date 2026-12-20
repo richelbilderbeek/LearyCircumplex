@@ -35,5 +35,4 @@ the more often the behavior is shown.
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/LearyCircumplex)
 - [Wikipedia's page on 'Interpersonal circumplex'](https://en.wikipedia.org/wiki/Interpersonal_circumplex)
